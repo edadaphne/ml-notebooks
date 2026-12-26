@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# course data, not mine to upload
+datasets/
+MedNISTSmall*
+*.zip
+*.gz
+*.nii
+*.pt
+*.pth
